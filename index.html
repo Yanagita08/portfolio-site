@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>My Portfolio</title>
+
+<link rel="stylesheet"
+href="style.css">
+<meta
+name="description"
+content="イラストレーターのポートフォリオサイト">
+<meta
+property="og:title"
+content="Illustrator Portfolio">
+
+<meta
+property="og:description"
+content="イラスト制作受付中">
+
+<meta
+property="og:image"
+content="images/hero.jpg">
+
+<meta
+name="keywords"
+content="イラスト,VTuber,Live2D,立ち絵">
+
+<meta
+name="author"
+content="あなたの名前">
+<link
+rel="icon"
+href="images/favicon.ico">
+
+</head>
+
+<body>
+    <div id="loading">
+
+Loading...
+
+</div>
+
+<a href="#contact"
+class="floating-btn">
+
+依頼する
+
+</a>
+
+<!-- ナビゲーション -->
+
+<nav>
+
+<div class="logo">
+
+My Portfolio
+
+</div>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#price">Price</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- メイン -->
+
+<header class="hero">
+
+<div class="hero-content">
+    
+
+<h1>
+Illustrator Portfolio
+</h1>
+
+<p>
+キャラクターデザイン・VTuber制作・一枚絵制作
+</p>
+
+<div class="status">
+● 現在受付中
+</div>
+
+<a href="#contact" class="btn">
+お見積りはこちら
+</a>
+
+</div>
+
+</header>
+
+<h1>
+
+Illustrator Portfolio
+
+</h1>
+
+<p>
+
+イラスト制作・VTuberデザイン
+
+</p>
+<div class="status">
+
+● 現在受付中
+
+</div>
+
+<a href="#contact"
+class="btn">
+
+お見積りはこちら
+
+</a>
+
+</header>
+
+<!-- 自己紹介 -->
+
+<section id="about">
+
+<h2>
+
+About
+
+</h2>
+
+<p>
+
+イラストレーターとして
+SNSアイコンや一枚絵、
+VTuberデザインを制作しています。
+
+</p>
+
+</section>
+
+<!-- ギャラリー -->
+
+
+
+<h2>
+<section id="works">
+
+<h2>Works</h2>
+
+<div class="works-grid">
+
+<div class="card">
+<h3>制作実績</h3>
+<p>120件以上</p>
+</div>
+
+<div class="card">
+<h3>VTuber案件</h3>
+<p>35件</p>
+</div>
+
+<div class="card">
+<h3>Live2D案件</h3>
+<p>20件</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="filter">
+
+<h2>Category</h2>
+
+<div class="filter-buttons">
+
+<button data-filter="all">
+すべて
+</button>
+
+<button data-filter="vtuber">
+VTuber
+</button>
+
+<button data-filter="live2d">
+Live2D
+</button>
+
+<button data-filter="icon">
+アイコン
+</button>
+
+<button data-filter="sd">
+SD
+</button>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+Gallery
+
+</h2>
+
+<div
+class="gallery"
+id="gallery-container">
+
+</div>
+</section>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- 料金 -->
+
+<section id="price">
+
+<h2>
+
+Price
+
+</h2>
+
+<table>
+
+<tr>
+<th>内容</th>
+<th>価格</th>
+</tr>
+
+<tr>
+<td>SNSアイコン</td>
+<td>3000円〜</td>
+</tr>
+
+<tr>
+<td>一枚絵</td>
+<td>10000円〜</td>
+</tr>
+
+<tr>
+<td>立ち絵</td>
+<td>15000円〜</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- お問い合わせ -->
+
+<section id="contact">
+
+<h2>
+
+Contact
+
+</h2>
+
+<p>
+
+ご依頼はこちらから
+
+</p>
+
+<button>
+
+<a
+href="https://forms.google.com/"
+target="_blank"
+class="btn">
+
+お見積り依頼
+
+</a>
+
+</button>
+
+</section>
+
+<section id="sns">
+
+<h2>SNS</h2>
+
+<div class="sns-links">
+
+<a
+href="https://x.com/あなたのID"
+target="_blank">
+
+X
+
+</a>
+
+<a
+href="https://x.com/あなたのID"
+target="_blank">
+
+pixiv
+
+</a>
+
+<a
+href="https://x.com/あなたのID"
+target="_blank">
+
+Instagram
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Your Portfolio
+
+</p>
+
+<div class="footer-links">
+
+<a href="#">X</a>
+
+<a href="#">Pixiv</a>
+
+<a href="#">Instagram</a>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+<div id="modal">
+
+<img id="modal-img">
+
+</div>
+
+<div id="work-modal">
+
+<div id="work-content">
+
+<span id="close-modal">
+
+✕
+
+</span>
+
+<img id="work-image">
+
+<h2 id="work-title">
+
+</h2>
+
+<p id="work-description">
+
+</p>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

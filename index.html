@@ -212,10 +212,21 @@ SD
 </section>
 
 <section id="gallery">
+<h2>Gallery</h2>
 
-Gallery
+<input
+  type="text"
+  id="searchBox"
+  placeholder="作品検索"
+  onkeyup="searchWorks()">
 
-</h2>
+
+<div class="filter-buttons">
+  <button onclick="filterWorks('all')">すべて</button>
+  <button onclick="filterWorks('キャラクター')">キャラクター</button>
+  <button onclick="filterWorks('背景')">背景</button>
+  <button onclick="filterWorks('SDキャラ')">SDキャラ</button>
+</div>
 
 <div
 class="gallery"

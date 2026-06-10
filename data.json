@@ -1,29 +1,9 @@
-[
+	[
   {
-    "title":"VTuber立ち絵",
-    "image":"images/work1.jpg",
-    "category":"vtuber",
-    "description":"VTuber用立ち絵制作"
-  },
-
-  {
-    "title":"Live2Dモデル",
-    "image":"images/work2.jpg",
-    "category":"live2d",
-    "description":"Live2D用パーツ分け"
-  },
-
-  {
-    "title":"SNSアイコン",
-    "image":"images/work3.jpg",
-    "category":"icon",
-    "description":"SNS用アイコン"
-  },
-
-  {
-    "title":"SDキャラ",
-    "image":"images/work4.jpg",
-    "category":"sd",
-    "description":"SDイラスト"
+    "id": "W001",
+    "title": "テスト",
+    "category": "キャラ",
+    "image": "images/work1.jpg",
+    "date": "2026-06-09T15:00:00.000Z"
   }
 ]

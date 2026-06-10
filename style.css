@@ -481,3 +481,13 @@ cursor:pointer;
 font-size:24px;
 
 }
+
+.filter-buttons{
+  margin:20px 0;
+}
+
+.filter-buttons button{
+  margin:5px;
+  padding:8px 16px;
+  cursor:pointer;
+}

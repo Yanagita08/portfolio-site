@@ -171,11 +171,14 @@ document.addEventListener(
 
 
 // モーダル閉じる
-document
-  .getElementById(
+const closeButton =
+  document.getElementById(
     "close-modal"
-  )
-  .addEventListener(
+  );
+
+if(closeButton){
+
+  closeButton.addEventListener(
     "click",
     () => {
 
@@ -184,3 +187,6 @@ document
 
     }
   );
+
+}
+
